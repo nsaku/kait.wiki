@@ -36,7 +36,7 @@
 
 [アンケートへのリンク（要PW）](http://nozomu.sakura.ne.jp/kait/)
 
-*** 統計
+## 統計
 
 [厚生労働省](https://www.mhlw.go.jp/toukei_hakusho/toukei/)
 
