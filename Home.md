@@ -1,10 +1,28 @@
 ## 資料
 
-1日目（9月17日）
+1日目（9月17日）：データの見える化
 
 [第1回　ガイダンス、データの見える化](https://github.com/nsaku/kait/raw/master/190917_tokei_lec1.pdf)<br/>
 [第2回　統計の基本と用語](https://github.com/nsaku/kait/raw/master/190917_tokei_lec2.pdf)<br/>
-[第3-4回　プログラミングの基礎](https://github.com/nsaku/kait/raw/master/190917_tokei_lec3-4.pdf)<br/>
+[第3-4回　プログラミングの基礎、自習](https://github.com/nsaku/kait/raw/master/190917_tokei_lec3-4.pdf)<br/>
+
+2日目（9月18日）：検定のこれだけは
+
+第5回　区間推定、分布とその使い方<br/>
+第6回　t検定<br/>
+第7-8回　前回の補足、検定で注意すること、そのほかの検定、自習<br/>
+
+3日目（9月19日）：多変量解析の雰囲気
+
+第9回　相関<br/>
+第10回　主成分分析、そのほかの多変量解析<br/>
+第11-12回　品質管理、自習<br/>
+
+4日目（9月23日）：データ準備、発表会
+
+第13回　自習<br/>
+第14回　自習<br/>
+第15回　発表会<br/>
 
 ## 主要なサイト
 
@@ -20,10 +38,13 @@
 
 *** 統計
 
+[厚生労働省](https://www.mhlw.go.jp/toukei_hakusho/toukei/)
+
 [政府統計](https://www.e-stat.go.jp/)
+
+[都道府県別統計とランキングｄ見る県民性](https://todo-ran.com/)
 
 [FAO](http://www.fao.org/home/en/)
 
-## 資料
+[WHO](https://www.who.int/healthinfo/statistics/)
 
-[資料１](https://github.com/nsaku/kait/wiki/%E8%B3%87%E6%96%99%EF%BC%91)
