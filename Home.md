@@ -1,7 +1,7 @@
 ## 資料
 
 1日目（9月17日）
-[第一回](https://github.com/nsaku/kait/190917_tokei_lec1.pdf)
+[第一回](https://github.com/nsaku/kait/raw/master/190917_tokei_lec1.pdf)
 
 ## 主要なサイト
 
