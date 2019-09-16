@@ -6,6 +6,8 @@
 [第2回　統計の基本と用語](https://github.com/nsaku/kait/raw/master/190917_tokei_lec2.pdf)<br/>
 [第3-4回　プログラミングの基礎、自習](https://github.com/nsaku/kait/raw/master/190917_tokei_lec3-4.pdf)<br/>
 
+[Googleアカウントとアンケートの作り方](https://github.com/nsaku/kait/raw/master/190917_make_enquete.pdf)<br/>
+
 2日目（9月18日）：検定のこれだけは
 
 第5回　区間推定、分布とその使い方<br/>
