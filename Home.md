@@ -10,9 +10,9 @@
 
 2日目（9月18日）：検定のこれだけは
 
-第5回　区間推定、分布とその使い方<br/>
-第6回　t検定<br/>
-第7-8回　前回の補足、検定で注意すること、そのほかの検定、自習<br/>
+[第5回　区間推定、分布とその使い方](https://github.com/nsaku/kait/raw/master/190917_tokei_lec5.pdf)<br/>
+[第6回　t検定](https://github.com/nsaku/kait/raw/master/190917_tokei_lec6.pdf)<br/>
+[第7-8回　前回の補足、検定で注意すること、そのほかの検定、自習](https://github.com/nsaku/kait/raw/master/190917_tokei_lec7-8.pdf)<br/>
 
 3日目（9月19日）：多変量解析の雰囲気
 
