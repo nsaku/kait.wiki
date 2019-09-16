@@ -1,7 +1,10 @@
 ## 資料
 
 1日目（9月17日）
-[第一回](https://github.com/nsaku/kait/raw/master/190917_tokei_lec1.pdf)
+
+[第1回　ガイダンス、データの見える化](https://github.com/nsaku/kait/raw/master/190917_tokei_lec1.pdf)
+
+[第2回　統計の基本と用語](https://github.com/nsaku/kait/raw/master/190917_tokei_lec2.pdf)
 
 ## 主要なサイト
 
