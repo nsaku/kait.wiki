@@ -2,9 +2,9 @@
 
 1日目（9月17日）
 
-[第1回　ガイダンス、データの見える化](https://github.com/nsaku/kait/raw/master/190917_tokei_lec1.pdf)
-
-[第2回　統計の基本と用語](https://github.com/nsaku/kait/raw/master/190917_tokei_lec2.pdf)
+[第1回　ガイダンス、データの見える化](https://github.com/nsaku/kait/raw/master/190917_tokei_lec1.pdf)<br/>
+[第2回　統計の基本と用語](https://github.com/nsaku/kait/raw/master/190917_tokei_lec2.pdf)<br/>
+[第3-4回　プログラミングの基礎](https://github.com/nsaku/kait/raw/master/190917_tokei_lec3-4.pdf)<br/>
 
 ## 主要なサイト
 
