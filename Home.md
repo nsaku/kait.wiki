@@ -18,6 +18,8 @@
 [第6回　t検定](https://github.com/nsaku/kait/raw/master/190917_tokei_lec6.pdf)<br/>
 [第7-8回　前回の補足、検定で注意すること、そのほかの検定、自習](https://github.com/nsaku/kait/raw/master/190917_tokei_lec7-8.pdf)<br/>
 
+[Excelで分布を描く](https://github.com/nsaku/kait/raw/master/190918_bunpu.pdf)<br/>
+
 3日目（9月19日）：多変量解析の雰囲気
 
 [第9-12回　相関、主成分分析、そのほかの多変量解析](https://github.com/nsaku/kait/raw/master/190917_tokei_lec9-12.pdf)<br/>
