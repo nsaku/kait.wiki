@@ -10,7 +10,7 @@
 [身長データエクセル（PWは同じ）](https://github.com/nsaku/kait/raw/master/190917_shincho.zip)<br/>
 
 [エクセルの基本](https://github.com/nsaku/kait/raw/master/190918_excel.pdf)<br/>
-[Pythonで平均値計算](https://github.com/nsaku/kait/raw/master/190918_phthon.pdf)<br/>
+[Pythonで平均値計算](https://github.com/nsaku/kait/raw/master/190918_python.pdf)<br/>
 
 2日目（9月18日）：検定のこれだけは
 
