@@ -28,6 +28,7 @@
 [お好みアンケート結果(PWは同じ)](https://github.com/nsaku/kait/raw/master/okonomi.zip)<br/>
 
 [MetaboAnalystを使ったPCA, PLSDA](https://github.com/nsaku/kait/raw/master/190919_metaboanalyst.pdf)<br/>
+[都道府県ランキングデータの整形](https://github.com/nsaku/kait/raw/master/190919_todoran_format.pdf)<br/>
 
 4日目（9月23日）：データ準備、発表会
 
