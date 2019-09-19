@@ -27,7 +27,7 @@
 [しゅうまい並び替えデータ](https://github.com/nsaku/kait/raw/master/ken.xlsx)<br/>
 [お好みアンケート結果(PWは同じ)](https://github.com/nsaku/kait/raw/master/okonomi.zip)<br/>
 
-[MetaboAnalystを使ったPCA, PLSDA](https://github.com/nsaku/kait/raw/master/ken.190919_metaboanalyst.pdf)<br/>
+[MetaboAnalystを使ったPCA, PLSDA](https://github.com/nsaku/kait/raw/master/190919_metaboanalyst.pdf)<br/>
 
 4日目（9月23日）：データ準備、発表会
 
