@@ -24,6 +24,7 @@
 
 [第9-12回　相関、主成分分析、そのほかの多変量解析](https://github.com/nsaku/kait/raw/master/190917_tokei_lec9-12.pdf)<br/>
 
+[しゅうまい並び替えデータ](https://github.com/nsaku/kait/raw/master/ken.xlsx)<br/>
 
 4日目（9月23日）：データ準備、発表会
 
