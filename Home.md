@@ -26,6 +26,7 @@
 
 [しゅうまい並び替えデータ](https://github.com/nsaku/kait/raw/master/ken.xlsx)<br/>
 [お好みアンケート結果(PWは同じ)](https://github.com/nsaku/kait/raw/master/okonomi.zip)<br/>
+[お好みアンケート結果グラフ画像(PWは同じ)](https://github.com/nsaku/kait/raw/master/190919_okonomi.zip)<br/>
 
 [MetaboAnalystを使ったPCA, PLSDA](https://github.com/nsaku/kait/raw/master/190919_metaboanalyst.pdf)<br/>
 [都道府県ランキングデータの整形](https://github.com/nsaku/kait/raw/master/190919_todoran_format.pdf)<br/>
