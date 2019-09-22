@@ -50,6 +50,8 @@
 
 [MetaboAnalyst PCAやPLS](https://www.metaboanalyst.ca/)
 
+[食品メタボロームレポジトリ](http://metabolites.in/foods)
+
 ## 統計
 
 [厚生労働省](https://www.mhlw.go.jp/toukei_hakusho/toukei/)
