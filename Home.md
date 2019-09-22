@@ -33,7 +33,7 @@
 
 4日目（9月23日）：データ準備、発表会
 
-[第13-15回　補足事項、自習、発表会](https://github.com/nsaku/kait/raw/master/190917_lec13-15.pdf)<br/>
+[第13-15回　補足事項、自習、発表会](https://github.com/nsaku/kait/raw/master/190917_tokei_lec13-15.pdf)<br/>
 [分散分析計算用Excel](https://github.com/nsaku/kait/raw/master/190923_anova.xlsx)<br/>
 
 ## 主要なサイト
